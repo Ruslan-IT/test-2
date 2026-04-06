@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 5.8.0, created on 2026-04-06 12:09:20
+/* Smarty version 5.8.0, created on 2026-04-06 17:24:27
   from 'file:home/index.tpl' */
 
 /* @var \Smarty\Template $_smarty_tpl */
 if ($_smarty_tpl->getCompiled()->isFresh($_smarty_tpl, array (
   'version' => '5.8.0',
-  'unifunc' => 'content_69d35c206d8a32_91760707',
+  'unifunc' => 'content_69d3a5fbaaa842_13587718',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     'ba2be8efff6f1aabe0c2e8fda7474f69af0585e7' => 
     array (
       0 => 'home/index.tpl',
-      1 => 1775459360,
+      1 => 1775477112,
       2 => 'file',
     ),
   ),
@@ -21,18 +21,18 @@ if ($_smarty_tpl->getCompiled()->isFresh($_smarty_tpl, array (
     'file:partials/sidebar.tpl' => 1,
   ),
 ))) {
-function content_69d35c206d8a32_91760707 (\Smarty\Template $_smarty_tpl) {
+function content_69d3a5fbaaa842_13587718 (\Smarty\Template $_smarty_tpl) {
 $_smarty_current_dir = 'D:\\OSPanel\\home\\54ts.local\\main\\templates\\home';
 $_smarty_tpl->getInheritance()->init($_smarty_tpl, true);
 ?>
 
 
 <?php 
-$_smarty_tpl->getInheritance()->instanceBlock($_smarty_tpl, 'Block_32180536269d35c206a7e87_16257029', "content");
+$_smarty_tpl->getInheritance()->instanceBlock($_smarty_tpl, 'Block_183355998669d3a5fb4afe05_69770130', "content");
 $_smarty_tpl->getInheritance()->endChild($_smarty_tpl, 'main.tpl', $_smarty_current_dir);
 }
 /* {block "content"} */
-class Block_32180536269d35c206a7e87_16257029 extends \Smarty\Runtime\Block
+class Block_183355998669d3a5fb4afe05_69770130 extends \Smarty\Runtime\Block
 {
 public function callBlock(\Smarty\Template $_smarty_tpl) {
 $_smarty_current_dir = 'D:\\OSPanel\\home\\54ts.local\\main\\templates\\home';
@@ -54,7 +54,7 @@ $_smarty_current_dir = 'D:\\OSPanel\\home\\54ts.local\\main\\templates\\home';
                         <h1 class="display-2 text-uppercase text-dark">Blog</h1>
                         <div class="breadcrumbs">
                             <span class="item">
-                              <a href="/">Главная страница </a>
+                              <a href="/">Номе </a>
                             </span>
 
                         </div>

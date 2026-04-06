@@ -1,18 +1,18 @@
 <?php
-/* Smarty version 5.8.0, created on 2026-04-06 11:10:47
+/* Smarty version 5.8.0, created on 2026-04-06 17:24:39
   from 'file:blog/category.tpl' */
 
 /* @var \Smarty\Template $_smarty_tpl */
 if ($_smarty_tpl->getCompiled()->isFresh($_smarty_tpl, array (
   'version' => '5.8.0',
-  'unifunc' => 'content_69d34e67eef977_50471529',
+  'unifunc' => 'content_69d3a607614275_52531907',
   'has_nocache_code' => false,
   'file_dependency' => 
   array (
     '6fc741c69911e82586c18dff783237f1ed986721' => 
     array (
       0 => 'blog/category.tpl',
-      1 => 1775455838,
+      1 => 1775477112,
       2 => 'file',
     ),
   ),
@@ -21,18 +21,18 @@ if ($_smarty_tpl->getCompiled()->isFresh($_smarty_tpl, array (
     'file:partials/sidebar.tpl' => 1,
   ),
 ))) {
-function content_69d34e67eef977_50471529 (\Smarty\Template $_smarty_tpl) {
+function content_69d3a607614275_52531907 (\Smarty\Template $_smarty_tpl) {
 $_smarty_current_dir = 'D:\\OSPanel\\home\\54ts.local\\main\\templates\\blog';
 $_smarty_tpl->getInheritance()->init($_smarty_tpl, true);
 ?>
 
 
 <?php 
-$_smarty_tpl->getInheritance()->instanceBlock($_smarty_tpl, 'Block_41378147869d34e67e6b2a3_77252870', "content");
+$_smarty_tpl->getInheritance()->instanceBlock($_smarty_tpl, 'Block_94594756769d3a6070b0806_46319041', "content");
 $_smarty_tpl->getInheritance()->endChild($_smarty_tpl, 'main.tpl', $_smarty_current_dir);
 }
 /* {block "content"} */
-class Block_41378147869d34e67e6b2a3_77252870 extends \Smarty\Runtime\Block
+class Block_94594756769d3a6070b0806_46319041 extends \Smarty\Runtime\Block
 {
 public function callBlock(\Smarty\Template $_smarty_tpl) {
 $_smarty_current_dir = 'D:\\OSPanel\\home\\54ts.local\\main\\templates\\blog';
@@ -117,7 +117,7 @@ $foreach0DoElse = false;
                                             </h3>
 
                                             <div class="card-meta text-muted">
-                                                <small>Просмотры: <?php echo $_smarty_tpl->getValue('post')['views'];?>
+                                                <small>Views: <?php echo $_smarty_tpl->getValue('post')['views'];?>
 </small><br>
                                                 <span class="meta-date"><?php echo $_smarty_tpl->getValue('post')['created_at'];?>
 </span>

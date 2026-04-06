@@ -1,13 +1,13 @@
 @echo off
-echo 🚀 Автодеплой запущен...
+echo 🚀
 
 setlocal enabledelayedexpansion
 
-REM Добавляем изменения
-echo 📦 Добавляем изменения в git...
+REM
+echo 📦 git...
 git add .
 git commit -m "Refactor controller"
 git push origin master
 
-echo ✅ Деплой завершен
+echo ✅
 pause
